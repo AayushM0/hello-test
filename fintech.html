@@ -1,0 +1,2698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinSight — Business Plan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #f8f9ff;
+            color: #1a1a2e;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* ── COVER PAGE ── */
+        .cover {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 50px;
+            page-break-after: always;
+            position: relative;
+        }
+
+        .cover-accent-top {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #4f46e5, #818cf8);
+        }
+
+        .cover-accent-bottom {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #4f46e5, #818cf8);
+        }
+
+        .cover-logo {
+            font-size: 72px;
+            font-weight: 900;
+            color: #4f46e5;
+            letter-spacing: -2px;
+            margin-bottom: 12px;
+        }
+
+        .cover-tagline {
+            font-size: 18px;
+            color: #6b7280;
+            font-weight: 400;
+            margin-bottom: 60px;
+            letter-spacing: 1px;
+        }
+
+        .cover-divider {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #4f46e5, #818cf8);
+            margin: 30px auto;
+        }
+
+        .cover-course {
+            font-size: 13px;
+            color: #9ca3af;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .cover-team {
+            font-size: 15px;
+            color: #374151;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .cover-badges {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .cover-badge {
+            background: #f0f0ff;
+            border: 1px solid #c7d2fe;
+            border-radius: 12px;
+            padding: 16px 24px;
+            text-align: center;
+        }
+
+        .cover-badge-value {
+            font-size: 26px;
+            font-weight: 800;
+            color: #4f46e5;
+            display: block;
+        }
+
+        .cover-badge-label {
+            font-size: 11px;
+            color: #6b7280;
+            display: block;
+            margin-top: 4px;
+        }
+
+        /* ── PAGE WRAPPER ── */
+        .page {
+            width: 210mm;
+            margin: 0 auto 20px;
+            background: #ffffff;
+            padding: 50px 55px;
+            page-break-after: always;
+            position: relative;
+        }
+
+        .page:last-child {
+            page-break-after: avoid;
+        }
+
+        /* ── HEADER BAR ── */
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 35px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #4f46e5;
+        }
+
+        .page-header-brand {
+            font-size: 18px;
+            font-weight: 800;
+            color: #4f46e5;
+            letter-spacing: -0.5px;
+        }
+
+        .page-header-section {
+            font-size: 11px;
+            color: #9ca3af;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* ── SECTION TITLES ── */
+        .section-number {
+            font-size: 11px;
+            font-weight: 700;
+            color: #4f46e5;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: 800;
+            color: #1a1a2e;
+            margin-bottom: 6px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-subtitle {
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        /* ── SUBSECTION HEADINGS ── */
+        h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #4f46e5;
+            margin: 28px 0 12px;
+        }
+
+        h4 {
+            font-size: 14px;
+            font-weight: 700;
+            color: #374151;
+            margin: 20px 0 10px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #374151;
+        }
+
+        ul,
+        ol {
+            margin: 10px 0 16px 20px;
+            color: #374151;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        /* ── HIGHLIGHT BOX ── */
+        .highlight-box {
+            background: #f0f0ff;
+            border-left: 4px solid #4f46e5;
+            border-radius: 0 8px 8px 0;
+            padding: 16px 20px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-size: 13px;
+            color: #374151;
+        }
+
+        .highlight-box strong {
+            color: #4f46e5;
+        }
+
+        /* ── CALLOUT BOX ── */
+        .callout {
+            background: #fefce8;
+            border: 1px solid #fde68a;
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin: 16px 0;
+            font-size: 13px;
+            color: #374151;
+        }
+
+        .callout-label {
+            font-weight: 700;
+            color: #d97706;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* ── TABLES ── */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0 24px;
+            font-size: 13px;
+        }
+
+        thead tr {
+            background: #4f46e5;
+            color: white;
+        }
+
+        thead th {
+            padding: 10px 12px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 0.3px;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f8f9ff;
+        }
+
+        tbody tr:hover {
+            background: #ede9fe;
+        }
+
+        tbody td {
+            padding: 9px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            color: #374151;
+            vertical-align: top;
+        }
+
+        tbody td:first-child {
+            font-weight: 600;
+            color: #1a1a2e;
+        }
+
+        .table-note {
+            font-size: 11px;
+            color: #6b7280;
+            font-style: italic;
+            margin-top: -16px;
+            margin-bottom: 20px;
+        }
+
+        /* ── METRIC CARDS ── */
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .metric-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .metric-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .metric-card {
+            background: #f0f0ff;
+            border: 1px solid #c7d2fe;
+            border-radius: 10px;
+            padding: 18px 16px;
+            text-align: center;
+        }
+
+        .metric-card-value {
+            font-size: 24px;
+            font-weight: 800;
+            color: #4f46e5;
+            display: block;
+            line-height: 1.2;
+        }
+
+        .metric-card-label {
+            font-size: 11px;
+            color: #6b7280;
+            display: block;
+            margin-top: 6px;
+            line-height: 1.4;
+        }
+
+        /* ── FEATURE PILLS ── */
+        .pill-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 16px 0;
+        }
+
+        .pill {
+            background: #ede9fe;
+            color: #4f46e5;
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* ── STEP BOXES ── */
+        .step-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin: 16px 0;
+        }
+
+        .step-box {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 16px;
+        }
+
+        .step-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #4f46e5;
+            margin-bottom: 6px;
+        }
+
+        .step-desc {
+            font-size: 12px;
+            color: #6b7280;
+            margin: 0;
+        }
+
+        /* ── PRICING CARDS ── */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .pricing-card {
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 20px 16px;
+        }
+
+        .pricing-card.featured {
+            border-color: #4f46e5;
+            background: #f0f0ff;
+        }
+
+        .pricing-tier {
+            font-size: 11px;
+            font-weight: 700;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .pricing-price {
+            font-size: 28px;
+            font-weight: 800;
+            color: #4f46e5;
+            margin: 6px 0 2px;
+        }
+
+        .pricing-period {
+            font-size: 12px;
+            color: #9ca3af;
+            margin-bottom: 14px;
+        }
+
+        .pricing-annual {
+            font-size: 11px;
+            color: #10b981;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .pricing-feature {
+            font-size: 12px;
+            color: #374151;
+            padding: 4px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+
+        .pricing-feature:before {
+            content: "✓ ";
+            color: #4f46e5;
+            font-weight: 700;
+        }
+
+        .pricing-no {
+            font-size: 12px;
+            color: #9ca3af;
+            padding: 4px 0;
+        }
+
+        .pricing-no:before {
+            content: "✗ ";
+            color: #ef4444;
+        }
+
+        /* ── PHASE CARDS ── */
+        .phase-card {
+            border-left: 4px solid #4f46e5;
+            background: #f9fafb;
+            border-radius: 0 10px 10px 0;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+        }
+
+        .phase-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #4f46e5;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .phase-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .phase-goal {
+            font-size: 12px;
+            color: #6b7280;
+            margin-bottom: 10px;
+        }
+
+        /* ── CODE / FORMULA BLOCK ── */
+        .formula-block {
+            background: #1a1a2e;
+            color: #a5f3fc;
+            border-radius: 8px;
+            padding: 16px 20px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            margin: 16px 0;
+            line-height: 1.8;
+            white-space: pre-wrap;
+        }
+
+        /* ── RISK CARDS ── */
+        .risk-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 14px;
+        }
+
+        .risk-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .risk-badge {
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .risk-high {
+            background: #fee2e2;
+            color: #dc2626;
+        }
+
+        .risk-medium {
+            background: #fef3c7;
+            color: #d97706;
+        }
+
+        .risk-name {
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+
+        .risk-desc {
+            font-size: 12px;
+            color: #6b7280;
+            margin: 0;
+        }
+
+        /* ── TOC ── */
+        .toc-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px dashed #e5e7eb;
+        }
+
+        .toc-number {
+            font-size: 13px;
+            font-weight: 700;
+            color: #4f46e5;
+            width: 30px;
+        }
+
+        .toc-title {
+            font-size: 13px;
+            color: #374151;
+            flex: 1;
+            padding-left: 10px;
+        }
+
+        .toc-page {
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        /* ── FOOTER ── */
+        .page-footer {
+            margin-top: 40px;
+            padding-top: 15px;
+            border-top: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            color: #9ca3af;
+        }
+
+        /* ── FINANCIAL HIGHLIGHT ── */
+        .fin-highlight {
+            background: linear-gradient(135deg, #4f46e5, #818cf8);
+            color: white;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+
+        .fin-highlight h4 {
+            color: white;
+            margin: 0 0 12px;
+            font-size: 15px;
+        }
+
+        .fin-highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .fin-highlight-item {
+            text-align: center;
+        }
+
+        .fin-highlight-value {
+            font-size: 22px;
+            font-weight: 800;
+            display: block;
+        }
+
+        .fin-highlight-label {
+            font-size: 11px;
+            opacity: 0.8;
+            display: block;
+            margin-top: 3px;
+        }
+
+        /* ── SCENARIO TABLE ── */
+        .scenario-good {
+            color: #10b981;
+            font-weight: 700;
+        }
+
+        .scenario-base {
+            color: #4f46e5;
+            font-weight: 700;
+        }
+
+        .scenario-bad {
+            color: #ef4444;
+            font-weight: 700;
+        }
+
+        /* ── PRINT ── */
+        @media print {
+            body {
+                background: white;
+            }
+
+            .page,
+            .cover {
+                margin: 0;
+                box-shadow: none;
+                page-break-after: always;
+            }
+        }
+
+        @media screen {
+
+            .cover,
+            .page {
+                box-shadow: 0 4px 24px rgba(79, 70, 229, 0.08);
+                margin-bottom: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ════════════════════════════════════════
+     COVER PAGE
+════════════════════════════════════════ -->
+    <div class="cover">
+        <div class="cover-accent-top"></div>
+
+        <div class="cover-logo">FINSIGHT</div>
+        <div class="cover-tagline">Privacy-First Automated Finance Manager</div>
+
+        <div class="cover-divider"></div>
+
+        <div class="cover-course">MMP 202 — Entrepreneurship and Business Incubation</div>
+        <div class="cover-team">Founding Team — 4 Members</div>
+
+        <div class="cover-badges">
+            <div class="cover-badge">
+                <span class="cover-badge-value">600M+</span>
+                <span class="cover-badge-label">Target Market<br>UPI Users, India</span>
+            </div>
+            <div class="cover-badge">
+                <span class="cover-badge-value">&lt;30s</span>
+                <span class="cover-badge-label">Setup Time<br>Instant Onboarding</span>
+            </div>
+            <div class="cover-badge">
+                <span class="cover-badge-value">ZERO</span>
+                <span class="cover-badge-label">Server Data<br>100% On-Device</span>
+            </div>
+            <div class="cover-badge">
+                <span class="cover-badge-value">₹13.2L</span>
+                <span class="cover-badge-label">Year 1 Net Revenue<br>Projected</span>
+            </div>
+        </div>
+
+        <div class="cover-accent-bottom"></div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     TABLE OF CONTENTS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">Table of Contents</span>
+        </div>
+
+        <div class="section-number">Contents</div>
+        <div class="section-title">Table of Contents</div>
+        <div class="section-subtitle">Business Plan — Complete Document</div>
+
+        <div class="toc-item"><span class="toc-number">01</span><span class="toc-title">Executive Summary</span><span
+                class="toc-page">3</span></div>
+        <div class="toc-item"><span class="toc-number">02</span><span class="toc-title">Customer Segments & Target
+                Market</span><span class="toc-page">4</span></div>
+        <div class="toc-item"><span class="toc-number">03</span><span class="toc-title">Market Analysis</span><span
+                class="toc-page">5</span></div>
+        <div class="toc-item"><span class="toc-number">04</span><span class="toc-title">Competitive
+                Landscape</span><span class="toc-page">6</span></div>
+        <div class="toc-item"><span class="toc-number">05</span><span class="toc-title">Product & Feature
+                Roadmap</span><span class="toc-page">7</span></div>
+        <div class="toc-item"><span class="toc-number">06</span><span class="toc-title">Revenue Model & Pricing
+                Strategy</span><span class="toc-page">8</span></div>
+        <div class="toc-item"><span class="toc-number">07</span><span class="toc-title">Go-to-Market
+                Strategy</span><span class="toc-page">9</span></div>
+        <div class="toc-item"><span class="toc-number">08</span><span class="toc-title">Long-term Vision & Strategic
+                Goals</span><span class="toc-page">10</span></div>
+        <div class="toc-item"><span class="toc-number">09</span><span class="toc-title">Financial Plan &
+                Projections</span><span class="toc-page">11</span></div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.1</span><span
+                class="toc-title" style="color:#9ca3af">Startup & One-Time Setup Costs</span><span
+                class="toc-page">11</span></div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.2</span><span
+                class="toc-title" style="color:#9ca3af">Monthly Fixed & Variable Costs</span><span
+                class="toc-page">12</span></div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.3</span><span
+                class="toc-title" style="color:#9ca3af">Marketing Cost Breakdown</span><span class="toc-page">13</span>
+        </div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.4</span><span
+                class="toc-title" style="color:#9ca3af">Month-by-Month Revenue (Year 1)</span><span
+                class="toc-page">14</span></div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.5</span><span
+                class="toc-title" style="color:#9ca3af">Break-Even Analysis</span><span class="toc-page">15</span></div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.6</span><span
+                class="toc-title" style="color:#9ca3af">Gross & Net Margin</span><span class="toc-page">16</span></div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.7</span><span
+                class="toc-title" style="color:#9ca3af">Unit Economics (ARPU, CAC, LTV)</span><span
+                class="toc-page">17</span></div>
+        <div class="toc-item" style="padding-left:30px"><span class="toc-number" style="color:#9ca3af">9.8</span><span
+                class="toc-title" style="color:#9ca3af">Financial Summary Dashboard</span><span
+                class="toc-page">18</span></div>
+        <div class="toc-item"><span class="toc-number">10</span><span class="toc-title">Risk Mitigation
+                Framework</span><span class="toc-page">19</span></div>
+        <div class="toc-item"><span class="toc-number">11</span><span class="toc-title">Legal Framework &
+                Compliance</span><span class="toc-page">20</span></div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>MMP 202 — Entrepreneurship and Business Incubation</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     01 — EXECUTIVE SUMMARY
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">01 — Executive Summary</span>
+        </div>
+
+        <div class="section-number">Section 01</div>
+        <div class="section-title">Executive Summary</div>
+        <div class="section-subtitle">Mission · Vision · Business Model Snapshot</div>
+
+        <div class="highlight-box">
+            <p><strong>Mission:</strong> Make financial tracking effortless and private for UPI users by eliminating
+                manual friction and ensuring data sovereignty.</p>
+            <p style="margin-top:8px;margin-bottom:0"><strong>Vision:</strong> Become the primary financial dashboard
+                for the UPI generation — where users understand their money without compromising their privacy.</p>
+        </div>
+
+        <h3>What is FinSight?</h3>
+        <p>FinSight is a <strong>privacy-first, automated personal finance manager</strong> built specifically for
+            India's UPI ecosystem. It reads bank SMS alerts directly on the user's phone, categorizes transactions using
+            on-device AI, and delivers intelligent spending insights — without a single byte of financial data ever
+            leaving the device.</p>
+
+        <div class="metric-grid">
+            <div class="metric-card">
+                <span class="metric-card-value">600M+</span>
+                <span class="metric-card-label">Target Market<br>(UPI Users, India)</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-card-value">&lt;30s</span>
+                <span class="metric-card-label">App Setup Time<br>(Instant Onboarding)</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-card-value">ZERO</span>
+                <span class="metric-card-label">Server Data<br>(100% On-Device)</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-card-value">1,250</span>
+                <span class="metric-card-label">Year 1 Premium<br>Subscribers Target</span>
+            </div>
+        </div>
+
+        <h3>Market Opportunity</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Market Level</th>
+                    <th>Scope</th>
+                    <th>Estimated Size</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>TAM — Total Addressable</td>
+                    <td>All smartphone users in India with digital payment capability</td>
+                    <td>700M+</td>
+                </tr>
+                <tr>
+                    <td>SAM — Serviceable Available</td>
+                    <td>Android users aged 18–40 with 5+ UPI transactions/week</td>
+                    <td>150–200M</td>
+                </tr>
+                <tr>
+                    <td>SOM — Serviceable Obtainable</td>
+                    <td>Privacy-conscious, tech-savvy urban early adopters</td>
+                    <td>1.5–2M</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Business Model Snapshot</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Year 1</th>
+                    <th>Year 2</th>
+                    <th>Year 3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Total Users</td>
+                    <td>75,000</td>
+                    <td>400,000</td>
+                    <td>1,200,000</td>
+                </tr>
+                <tr>
+                    <td>Paying Subscribers</td>
+                    <td>1,490</td>
+                    <td>11,000</td>
+                    <td>41,500</td>
+                </tr>
+                <tr>
+                    <td>Total Net Revenue</td>
+                    <td>₹13.23 Lac</td>
+                    <td>₹1.31 Cr</td>
+                    <td>₹5.03 Cr</td>
+                </tr>
+                <tr>
+                    <td>Gross Margin</td>
+                    <td>~88%</td>
+                    <td>~96%</td>
+                    <td>~98%</td>
+                </tr>
+                <tr>
+                    <td>Break-Even</td>
+                    <td>Month 2</td>
+                    <td>Already profitable</td>
+                    <td>Scaling</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="highlight-box">
+            <p><strong>Our Strategic Moat:</strong> FinSight is the ONLY solution in the Indian market combining full
+                SMS automation with verifiable on-device privacy. No cloud-based competitor can allow a user to open
+                Android Settings and confirm the app has no internet access. This is architecturally impossible to
+                replicate.</p>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 3</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     02 — CUSTOMER SEGMENTS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">02 — Customer Segments & Target Market</span>
+        </div>
+
+        <div class="section-number">Section 02</div>
+        <div class="section-title">Customer Segments & Target Market</div>
+        <div class="section-subtitle">Primary Persona · TAM / SAM / SOM · Secondary Segments</div>
+
+        <h3>Primary Persona — The Digital Native Earner</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Detailed Profile</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Age</td>
+                    <td>22–32 years</td>
+                </tr>
+                <tr>
+                    <td>Location</td>
+                    <td>Urban India — Tier 1 & Tier 2 cities</td>
+                </tr>
+                <tr>
+                    <td>Income</td>
+                    <td>₹25,000–₹80,000 per month</td>
+                </tr>
+                <tr>
+                    <td>Device</td>
+                    <td>Primarily Android (85%+ of India's smartphone market)</td>
+                </tr>
+                <tr>
+                    <td>UPI Usage</td>
+                    <td>15–25 transactions per week</td>
+                </tr>
+                <tr>
+                    <td>Behavioral Traits</td>
+                    <td>Privacy-conscious, resists manual logging, values automation that reduces cognitive load</td>
+                </tr>
+                <tr>
+                    <td>Core Pain Points</td>
+                    <td>Loses track of micro-spending (chai, rides), wary of cloud-based bank apps, needs subscription
+                        visibility and group splitting</td>
+                </tr>
+                <tr>
+                    <td>Willingness to Pay</td>
+                    <td>₹99–₹249/month for genuine automation with verified privacy</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Market Segmentation — TAM / SAM / SOM</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Market Level</th>
+                    <th>Scope Definition</th>
+                    <th>Estimated Size</th>
+                    <th>Strategic Rationale</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>TAM</td>
+                    <td>All smartphone users in India with digital payment capability</td>
+                    <td>700M+</td>
+                    <td>India's smartphone penetration crossed 700M. Every UPI user is a potential FinSight user.</td>
+                </tr>
+                <tr>
+                    <td>SAM</td>
+                    <td>Android users aged 18–40 with 5+ UPI transactions per week</td>
+                    <td>150–200M</td>
+                    <td>Active digital payers who benefit most from automated SMS tracking. Android = 85% of India.</td>
+                </tr>
+                <tr>
+                    <td>SOM</td>
+                    <td>Privacy-conscious, tech-aware urban early adopters</td>
+                    <td>1.5–2M</td>
+                    <td>Targeting ~1% of SAM — a standard early-adopter capture rate — through organic content and
+                        community outreach. This segment has both willingness to pay and values privacy-first solutions.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Secondary Target Segments</h3>
+        <div class="step-grid">
+            <div class="step-box">
+                <div class="step-title">Students & Young Professionals</div>
+                <p class="step-desc">Sharing rent, food, and trip expenses. Need guided budgeting and simple group
+                    splitting. High lifetime value as income grows.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Small Business Owners & Freelancers</div>
+                <p class="step-desc">Managing personal and business expenses. Need categorization for tax filing and
+                    accounting integration.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Privacy Advocates</div>
+                <p class="step-desc">Actively seeking alternatives to data-harvesting apps. Convert at higher rates, pay
+                    for premium features, drive organic word-of-mouth.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Subscription Tracker Users</div>
+                <p class="step-desc">Users paying for multiple streaming, SaaS, and app subscriptions who lose track of
+                    recurring charges — a growing urban pain point.</p>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 4</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     03 — MARKET ANALYSIS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">03 — Market Analysis</span>
+        </div>
+
+        <div class="section-number">Section 03</div>
+        <div class="section-title">Market Analysis</div>
+        <div class="section-subtitle">Market Trends · Growth Drivers · Market Size Validation</div>
+
+        <h3>Market Trends & Growth Drivers</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Trend</th>
+                    <th>Current Data</th>
+                    <th>Strategic Opportunity</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>UPI Explosive Growth</td>
+                    <td>UPI transactions crossed 13 billion/month in 2024, growing 48% YoY. ~70% are micro-transactions
+                        under ₹500.</td>
+                    <td>This volume is exactly what traditional tools fail to track. FinSight's automated SMS tracking
+                        is purpose-built for this.</td>
+                </tr>
+                <tr>
+                    <td>Privacy Awareness Surge</td>
+                    <td>India's DPDPA 2023 creates compliance pressure on cloud-based financial apps. Post-breach
+                        consumer anxiety is measurably rising.</td>
+                    <td>FinSight's verifiable on-device architecture becomes a competitive advantage as regulatory
+                        pressure increases on competitors.</td>
+                </tr>
+                <tr>
+                    <td>Financial Literacy Push</td>
+                    <td>Government-led financial literacy initiatives active. FIRE movement gaining traction. Personal
+                        finance content booming on YouTube and Instagram.</td>
+                    <td>Content-led marketing around financial awareness aligns with FinSight's educational positioning.
+                    </td>
+                </tr>
+                <tr>
+                    <td>SME Digitization</td>
+                    <td>GST compliance requirements pushing small businesses to formally track and categorize expenses.
+                    </td>
+                    <td>Business tier addresses a real, urgent pain with high willingness to pay.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Market Size Validation</h3>
+        <p>India's UPI ecosystem grew from 1 billion monthly transactions in 2019 to over 13 billion in 2024 — a 13x
+            growth in 5 years, driven by government push, smartphone penetration, and merchant adoption.</p>
+        <p>The target demographic — urban millennials and Gen-Z aged 18–35 — is the fastest-growing UPI user cohort.
+            They are also the least served by existing privacy-respecting finance tools.</p>
+
+        <div class="highlight-box">
+            <p><strong>The Gap FinSight Fills:</strong> There is currently no Android app in India offering both (a)
+                full SMS-based automation and (b) verifiable on-device privacy. This is a genuine, unoccupied white
+                space in a market of 600M+ active UPI users.</p>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 5</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     04 — COMPETITIVE LANDSCAPE
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">04 — Competitive Landscape</span>
+        </div>
+
+        <div class="section-number">Section 04</div>
+        <div class="section-title">Competitive Landscape</div>
+        <div class="section-subtitle">Feature Comparison · Competitive Advantages · Unique Market Position</div>
+
+        <h3>Feature Comparison Matrix</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Splitwise</th>
+                    <th>SplitKaro</th>
+                    <th>Spreadsheets</th>
+                    <th>FinSight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Setup Time</td>
+                    <td>5–10 min</td>
+                    <td>2–3 min</td>
+                    <td>30+ min</td>
+                    <td><strong>&lt;30 seconds</strong></td>
+                </tr>
+                <tr>
+                    <td>Data Privacy</td>
+                    <td>Cloud — US servers</td>
+                    <td>Cloud — Indian servers</td>
+                    <td>High (local Excel)</td>
+                    <td><strong>Extreme — 100% on-device, verifiable</strong></td>
+                </tr>
+                <tr>
+                    <td>Automation Level</td>
+                    <td>None — fully manual</td>
+                    <td>None — fully manual</td>
+                    <td>None — manual formulas</td>
+                    <td><strong>Full — SMS parsing</strong></td>
+                </tr>
+                <tr>
+                    <td>UPI/SMS Support</td>
+                    <td>No</td>
+                    <td>Partial</td>
+                    <td>Manual only</td>
+                    <td><strong>Native — 150+ banks</strong></td>
+                </tr>
+                <tr>
+                    <td>Offline Capability</td>
+                    <td>No</td>
+                    <td>No</td>
+                    <td>Yes (Excel only)</td>
+                    <td><strong>Yes — 100% offline</strong></td>
+                </tr>
+                <tr>
+                    <td>AI Analytics</td>
+                    <td>No</td>
+                    <td>No</td>
+                    <td>No</td>
+                    <td><strong>Yes — on-device ML</strong></td>
+                </tr>
+                <tr>
+                    <td>Group Splitting</td>
+                    <td>Excellent</td>
+                    <td>Good</td>
+                    <td>Manual</td>
+                    <td><strong>Built-in, auto-calc</strong></td>
+                </tr>
+                <tr>
+                    <td>Monthly Cost</td>
+                    <td>₹500 (~$5.99)</td>
+                    <td>₹49</td>
+                    <td>Free</td>
+                    <td><strong>₹0 / ₹99 / ₹249</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Competitive Advantages</h3>
+        <div class="step-grid">
+            <div class="step-box">
+                <div class="step-title">vs Splitwise (International)</div>
+                <p class="step-desc">Full automation Splitwise lacks. Superior on-device privacy. Native UPI/SMS
+                    integration built for India's 150+ banks. Significantly more affordable.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">vs SplitKaro (Indian)</div>
+                <p class="step-desc">Zero effort through SMS automation vs SplitKaro's 100% manual entry. Better
+                    privacy, full AI analytics, and comprehensive personal finance beyond group splitting.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">vs Spreadsheets</div>
+                <p class="step-desc">No learning curve. Real-time automatic updates. Mobile-native UX. No manual
+                    maintenance. Actual intelligence, not just formulas.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">vs Cloud-Based Aggregators</div>
+                <p class="step-desc">Cannot match verifiable offline privacy. Their business models require internet
+                    connectivity — making our trust signal architecturally impossible for them to replicate.</p>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <p><strong>Unique Market Position:</strong> FinSight is the ONLY solution currently offering both HIGH
+                AUTOMATION and HIGH PRIVACY simultaneously. Every competitor offers one or neither — never both. This is
+                our core strategic moat.</p>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 6</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     05 — PRODUCT ROADMAP
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">05 — Product & Feature Roadmap</span>
+        </div>
+
+        <div class="section-number">Section 05</div>
+        <div class="section-title">Product & Feature Roadmap</div>
+        <div class="section-subtitle">Phase 1 MVP · Phase 2 Premium · Phase 3 Business Tier · Future Vision</div>
+
+        <div class="phase-card">
+            <div class="phase-label">Phase 1 — Months 1–3</div>
+            <div class="phase-title">MVP Launch</div>
+            <div class="phase-goal">Goal: Prove core product works. Target 5,000 organic installs and validate 40%+
+                Day-30 retention.</div>
+            <div class="pill-grid">
+                <span class="pill">SMS Interception Engine</span>
+                <span class="pill">150+ Bank Support</span>
+                <span class="pill">8-Category Auto-Sort</span>
+                <span class="pill">AES-256 Encryption</span>
+                <span class="pill">Biometric Lock</span>
+                <span class="pill">Manual Entry Mode</span>
+                <span class="pill">30-Day History</span>
+                <span class="pill">CSV Export</span>
+                <span class="pill">Permission Audit Dashboard</span>
+                <span class="pill">Human-in-Loop Confirmation</span>
+            </div>
+        </div>
+
+        <div class="phase-card">
+            <div class="phase-label">Phase 2 — Months 4–8</div>
+            <div class="phase-title">Premium Features Launch</div>
+            <div class="phase-goal">Goal: Introduce monetization. Hit ₹20 Lac revenue run-rate with 50,000 MAU and 5%
+                paid conversion.</div>
+            <div class="pill-grid">
+                <span class="pill">Burn-Rate Budgeting</span>
+                <span class="pill">Subscription Detection</span>
+                <span class="pill">AI Health Score</span>
+                <span class="pill">Trend Analysis</span>
+                <span class="pill">Peer Comparison</span>
+                <span class="pill">Custom Budgets</span>
+                <span class="pill">Multi-Bank Support</span>
+                <span class="pill">PDF/CSV Tax Export</span>
+                <span class="pill">Group Expense Splitting</span>
+                <span class="pill">Settlement Tracking</span>
+            </div>
+        </div>
+
+        <div class="phase-card">
+            <div class="phase-label">Phase 3 — Months 9–18</div>
+            <div class="phase-title">AI Personalization & Business Tier</div>
+            <div class="phase-goal">Goal: ₹1 Cr ARR. Launch B2B with 500 Business seats and 200,000 MAU.</div>
+            <div class="pill-grid">
+                <span class="pill">Personal AI Advisor</span>
+                <span class="pill">Savings Goal Planning</span>
+                <span class="pill">What-If Modeling</span>
+                <span class="pill">Business Expense Module</span>
+                <span class="pill">Manager Approvals</span>
+                <span class="pill">GST-Ready Reporting</span>
+                <span class="pill">Tally Integration</span>
+                <span class="pill">Team Dashboard</span>
+            </div>
+        </div>
+
+        <div class="phase-card" style="border-color:#818cf8">
+            <div class="phase-label" style="color:#818cf8">Future Vision — 18+ Months</div>
+            <div class="phase-title">Platform & Global Expansion</div>
+            <div class="phase-goal">Strategic API integration with PhonePe or Google Pay. Expansion to Southeast Asia,
+                Latin America, and Africa — markets with similar SMS-based banking infrastructure.</div>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 7</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     06 — REVENUE MODEL & PRICING
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">06 — Revenue Model & Pricing Strategy</span>
+        </div>
+
+        <div class="section-number">Section 06</div>
+        <div class="section-title">Revenue Model & Pricing Strategy</div>
+        <div class="section-subtitle">Freemium Model · Pricing Tiers · Pricing Rationale</div>
+
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-tier">Free Tier</div>
+                <div class="pricing-price">₹0</div>
+                <div class="pricing-period">per month</div>
+                <div class="pricing-feature">Unlimited manual logging</div>
+                <div class="pricing-feature">Basic 8-category system</div>
+                <div class="pricing-feature">30-day transaction history</div>
+                <div class="pricing-feature">Simple spending summaries</div>
+                <div class="pricing-feature">100% offline functionality</div>
+                <div class="pricing-feature">AES-256 encryption</div>
+                <div class="pricing-feature">Biometric lock</div>
+                <div class="pricing-no">No automatic SMS logging</div>
+                <div class="pricing-no">No AI analytics</div>
+                <div class="pricing-no">No group splitting</div>
+                <div class="pricing-no">No budget planning</div>
+            </div>
+            <div class="pricing-card featured">
+                <div class="pricing-tier">Premium</div>
+                <div class="pricing-price">₹99</div>
+                <div class="pricing-period">per month</div>
+                <div class="pricing-annual">₹799/year — saves 33%</div>
+                <div class="pricing-feature">Auto SMS logging (150+ banks)</div>
+                <div class="pricing-feature">Multi-bank tracking</div>
+                <div class="pricing-feature">AI spending insights</div>
+                <div class="pricing-feature">Monthly health score</div>
+                <div class="pricing-feature">Subscription detection</div>
+                <div class="pricing-feature">Burn-rate predictions</div>
+                <div class="pricing-feature">Custom categories & tags</div>
+                <div class="pricing-feature">PDF/CSV tax exports</div>
+                <div class="pricing-feature">Budget creation & tracking</div>
+                <div class="pricing-feature">Group expense splitting</div>
+                <div class="pricing-feature">Priority email support</div>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-tier">Premium Plus</div>
+                <div class="pricing-price">₹249</div>
+                <div class="pricing-period">per month</div>
+                <div class="pricing-annual">₹1,999/year — saves 33%</div>
+                <div class="pricing-feature">Personal AI financial planner</div>
+                <div class="pricing-feature">Custom savings goal planning</div>
+                <div class="pricing-feature">What-if scenario modeling</div>
+                <div class="pricing-feature">Predictive financial alerts</div>
+                <div class="pricing-feature">Monthly AI strategy sessions</div>
+                <div class="pricing-feature">Spending psychology insights</div>
+                <div class="pricing-feature">Automated savings plans</div>
+                <div class="pricing-feature">OCR receipt scanning (10/mo)</div>
+                <div class="pricing-feature">Voice transaction logging</div>
+                <div class="pricing-feature">Net worth tracking</div>
+                <div class="pricing-feature">Dedicated 12hr support</div>
+            </div>
+        </div>
+
+        <h3>Business Tier — ₹499 per seat per month</h3>
+        <div class="highlight-box">
+            <p><strong>Minimum: 5 seats | Annual contract required</strong> — For SMEs, startups, CA firms. Includes
+                everything in Premium Plus plus: multi-user centralized dashboard, employee expense submission, manager
+                approval system, GST-ready reporting, direct export to Tally/Zoho/QuickBooks, dedicated account manager,
+                and team spending analytics.</p>
+        </div>
+
+        <h3>Why This Pricing Works</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tier</th>
+                    <th>Benchmark</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Free</td>
+                    <td>Industry standard for freemium apps</td>
+                    <td>Drives installs, builds habit, creates natural upgrade pressure</td>
+                </tr>
+                <tr>
+                    <td>₹99/month</td>
+                    <td>Less than 2 café coffees</td>
+                    <td>Below psychological resistance for target income bracket (₹25K–₹80K/month)</td>
+                </tr>
+                <tr>
+                    <td>₹249/month</td>
+                    <td>Below Netflix India premium plan</td>
+                    <td>Positioned as financial tool — easier to justify than entertainment spend</td>
+                </tr>
+                <tr>
+                    <td>₹499/seat</td>
+                    <td>Well below Zoho Expense (₹800+/user)</td>
+                    <td>Competitive for SME segment with stronger privacy proposition</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 8</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     07 — GO-TO-MARKET STRATEGY
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">07 — Go-to-Market Strategy</span>
+        </div>
+
+        <div class="section-number">Section 07</div>
+        <div class="section-title">Go-to-Market Strategy</div>
+        <div class="section-subtitle">Phase-Wise GTM · Channel Strategy · Growth Levers</div>
+
+        <div class="phase-card">
+            <div class="phase-label">Phase 1 — Months 1–3</div>
+            <div class="phase-title">Seed & Validate</div>
+            <div class="phase-goal"><strong>Strategy:</strong> Launch open beta targeting early adopter communities —
+                tech forums, Reddit India, fintech communities, college WhatsApp networks. Focus on viral content around
+                SMS privacy education.</div>
+            <p style="font-size:12px;margin:8px 0 0"><strong>Target:</strong> 5,000 organic installs | 200 user
+                interviews | Product-market fit validation</p>
+        </div>
+
+        <div class="phase-card">
+            <div class="phase-label">Phase 2 — Months 4–8</div>
+            <div class="phase-title">Content-Led Growth</div>
+            <div class="phase-goal"><strong>Strategy:</strong> Partner with 10–15 personal finance creators on YouTube
+                and Instagram. Run referral program (refer a friend — both get 1 month free). Optimize App Store listing
+                (ASO) for high-intent keywords like "UPI tracker," "expense manager India," "SMS finance app."</div>
+            <p style="font-size:12px;margin:8px 0 0"><strong>Target:</strong> 50,000 MAU | 5% paid conversion | ₹20 Lac
+                revenue</p>
+        </div>
+
+        <div class="phase-card">
+            <div class="phase-label">Phase 3 — Months 9–18</div>
+            <div class="phase-title">Institutional & B2B Expansion</div>
+            <div class="phase-goal"><strong>Strategy:</strong> Pilot Business tier with 5–10 SMEs. Launch university
+                ambassador program. Begin partnership conversations with UPI platforms (PhonePe, Google Pay).</div>
+            <p style="font-size:12px;margin:8px 0 0"><strong>Target:</strong> 200,000 MAU | 500 Business seats | ₹1 Cr
+                ARR</p>
+        </div>
+
+        <h3>Channel Strategy Summary</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Channel</th>
+                    <th>Tactic</th>
+                    <th>Why It Works</th>
+                    <th>KPI</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Instagram / YouTube</td>
+                    <td>Daily finance content, privacy education reels, "SMS scam" awareness</td>
+                    <td>Meets target users on primary discovery platform. Privacy content is inherently shareable.</td>
+                    <td>Follower growth, install referrals</td>
+                </tr>
+                <tr>
+                    <td>Reddit India / FinTwit</td>
+                    <td>Honest product posts, community Q&A, beta feedback threads</td>
+                    <td>High-trust early adopter community with strong word-of-mouth amplification</td>
+                    <td>Post upvotes, organic installs</td>
+                </tr>
+                <tr>
+                    <td>Micro-Influencers</td>
+                    <td>2–3 creator posts/month at 10K–100K follower range</td>
+                    <td>3–5x higher engagement than macro-influencers. Trust > reach for a privacy app.</td>
+                    <td>Conversion per post</td>
+                </tr>
+                <tr>
+                    <td>Referral Program</td>
+                    <td>Refer a friend → both get 1 month Premium free</td>
+                    <td>Viral loop with low cash cost. Proven in fintech (Zepto, CRED)</td>
+                    <td>Referral share of new signups</td>
+                </tr>
+                <tr>
+                    <td>College Outreach</td>
+                    <td>Campus ambassador program, student finance workshops</td>
+                    <td>Reaches student segment at zero or near-zero cost</td>
+                    <td>Installs per campus</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 9</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     08 — LONG-TERM VISION
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">08 — Long-term Vision & Strategic Goals</span>
+        </div>
+
+        <div class="section-number">Section 08</div>
+        <div class="section-title">Long-term Vision & Strategic Goals</div>
+        <div class="section-subtitle">5-Year Strategic Goals · North Star Metrics</div>
+
+        <div class="highlight-box">
+            <p><strong>Vision:</strong> Become India's Complete Financial Operating System — the single dashboard where
+                users manage, understand, and optimize every aspect of their financial life.</p>
+        </div>
+
+        <div class="step-grid">
+            <div class="step-box">
+                <div class="step-title">Goal 1 — UPI Platform Integration</div>
+                <p class="step-desc">Embed FinSight as the intelligence layer within PhonePe, Google Pay, or Paytm.
+                    Reach users at the point of transaction. Pilot by Year 2, full launch by Year 3. Expected 10x user
+                    growth.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Goal 2 — AI Maturity</div>
+                <p class="step-desc">Evolve from pattern recognition to a personal AI financial advisor. Cash flow
+                    forecasting, goal-based planning, predictive alerts — all 100% on-device through federated learning.
+                </p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Goal 3 — Ecosystem Expansion</div>
+                <p class="step-desc">Add modules for investment tracking, bill pay, credit score monitoring, tax
+                    optimization, and insurance management by Year 4–5.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Goal 4 — Privacy Leadership</div>
+                <p class="step-desc">Establish FinSight as the gold standard for privacy in Indian fintech. Transparency
+                    reports, third-party audits, "Verify, Don't Trust" campaign. Build an insurmountable trust moat.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Goal 5 — Global Expansion</div>
+                <p class="step-desc">Replicate India's model in Southeast Asia, Latin America, and Africa — markets with
+                    similar SMS-based banking infrastructure and rising privacy consciousness.</p>
+            </div>
+            <div class="step-box">
+                <div class="step-title">Goal 6 — B2B Scale</div>
+                <p class="step-desc">Grow Business tier to 10,000+ seats by Year 5. Target CA firms, SME clusters, and
+                    startup ecosystems as institutional clients with dedicated account management.</p>
+            </div>
+        </div>
+
+        <h3>5-Year North Star Metrics</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Year 1</th>
+                    <th>Year 3</th>
+                    <th>Year 5</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Total Users</td>
+                    <td>75,000</td>
+                    <td>1,200,000</td>
+                    <td>10,000,000</td>
+                </tr>
+                <tr>
+                    <td>Annual Net Revenue</td>
+                    <td>₹13.23 Lac</td>
+                    <td>₹5.03 Cr</td>
+                    <td>₹45 Cr</td>
+                </tr>
+                <tr>
+                    <td>Markets Operating</td>
+                    <td>India</td>
+                    <td>India + 1 pilot</td>
+                    <td>5 countries</td>
+                </tr>
+                <tr>
+                    <td>Team Size</td>
+                    <td>4 founders</td>
+                    <td>15 people</td>
+                    <td>50 people</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 10</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.1 — STARTUP COSTS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09 — Financial Plan & Projections</span>
+        </div>
+
+        <div class="section-number">Section 09.1</div>
+        <div class="section-title">Startup & One-Time Setup Costs</div>
+        <div class="section-subtitle">What It Costs to Legally Launch FinSight — Bootstrapped Model</div>
+
+        <p>FinSight is a bootstrapped student startup. There is no office rent, no physical infrastructure, and no
+            upfront hardware beyond what the founding team already owns. All core development is done in-house by the
+            technical co-founders.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Cost (₹)</th>
+                    <th>Why This Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Google Play Store Developer Account</td>
+                    <td>1,750</td>
+                    <td>One-time lifetime registration fee. Standard for all Android app publishers. Required to publish
+                        on Play Store.</td>
+                </tr>
+                <tr>
+                    <td>Domain Name (finsight.app)</td>
+                    <td>2,500/year</td>
+                    <td>.app domains cost approximately ₹2,000–3,000/year. Required for professional email and landing
+                        page.</td>
+                </tr>
+                <tr>
+                    <td>Website Hosting (Landing Page)</td>
+                    <td>1,200/year</td>
+                    <td>Basic static hosting on Vercel — free tier sufficient initially. ₹1,200 is the paid tier buffer
+                        for traffic spikes.</td>
+                </tr>
+                <tr>
+                    <td>SSL Certificate</td>
+                    <td>0</td>
+                    <td>Free via Let's Encrypt / Vercel. No additional cost needed.</td>
+                </tr>
+                <tr>
+                    <td>Legal — Privacy Policy & Terms of Use</td>
+                    <td>5,000</td>
+                    <td>One-time drafting via legal tech platform (LegalWiz, VakilSearch). Required before app store
+                        submission.</td>
+                </tr>
+                <tr>
+                    <td>App Store Icon, Branding & UI Assets</td>
+                    <td>0</td>
+                    <td>Done in-house by the CPO. No external design agency in Year 1.</td>
+                </tr>
+                <tr>
+                    <td>TensorFlow Lite Model Training (Cloud Compute)</td>
+                    <td>3,000</td>
+                    <td>One-time cost to train the on-device ML model on a cloud GPU instance (Google Colab Pro). After
+                        training, the model runs fully on-device — zero recurring cost.</td>
+                </tr>
+                <tr>
+                    <td><strong>TOTAL ONE-TIME SETUP COST</strong></td>
+                    <td><strong>₹13,450</strong></td>
+                    <td><strong>Deliberately lean. On-device architecture means no server infrastructure to set
+                            up.</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 11</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.2 — FIXED & VARIABLE COSTS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09.2 — Monthly Fixed & Variable Cost Breakdown</span>
+        </div>
+
+        <div class="section-number">Section 09.2</div>
+        <div class="section-title">Monthly Fixed & Variable Costs</div>
+        <div class="section-subtitle">What We Pay Every Month · What Scales with Users</div>
+
+        <h3>Fixed Costs — Monthly (Year 1)</h3>
+        <p style="font-size:12px;color:#6b7280">These costs exist regardless of how many users we have.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Cost Head</th>
+                    <th>Monthly (₹)</th>
+                    <th>Annual (₹)</th>
+                    <th>Justification</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Cloud Infrastructure</td>
+                    <td>2,500</td>
+                    <td>30,000</td>
+                    <td>Firebase + Supabase for account management only (email + encrypted password hash). Financial
+                        data never touches our servers. ₹2,500 is buffer for when free tier limits are reached.</td>
+                </tr>
+                <tr>
+                    <td>Email & Communication Tools</td>
+                    <td>500</td>
+                    <td>6,000</td>
+                    <td>Google Workspace Starter — ₹125/user/month × 4 founders. Professional email
+                        (support@finsight.app).</td>
+                </tr>
+                <tr>
+                    <td>Domain & Hosting (amortized)</td>
+                    <td>308</td>
+                    <td>3,700</td>
+                    <td>Annual domain + hosting costs divided by 12 months.</td>
+                </tr>
+                <tr>
+                    <td>App Store Fee (amortized)</td>
+                    <td>145</td>
+                    <td>1,750</td>
+                    <td>One-time Play Store fee amortized monthly for accounting purposes.</td>
+                </tr>
+                <tr>
+                    <td>Marketing — Content & Organic</td>
+                    <td>5,000</td>
+                    <td>60,000</td>
+                    <td>Canva Pro (~₹4,000/year), scheduling tools, minor paid boosts. Primarily founder time-based.
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>TOTAL MONTHLY FIXED COST</strong></td>
+                    <td><strong>₹8,453</strong></td>
+                    <td><strong>₹1,01,450</strong></td>
+                    <td><strong>Exceptionally low due to on-device architecture</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Variable Costs — Per User / Per Transaction</h3>
+        <p style="font-size:12px;color:#6b7280">These costs scale directly with usage.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Variable Cost</th>
+                    <th>Amount</th>
+                    <th>How It Works</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Payment Gateway MDR (Razorpay)</td>
+                    <td>2% of payment</td>
+                    <td>When user pays ₹99/month, Razorpay takes ₹1.98. Applied to every subscription collection. No
+                        fixed fee.</td>
+                </tr>
+                <tr>
+                    <td>App Store Commission</td>
+                    <td>15% of in-app revenue</td>
+                    <td>Google Play takes 15% for developers earning under $1M/year. Applied to all subscription
+                        revenue.</td>
+                </tr>
+                <tr>
+                    <td>Push Notifications (Firebase)</td>
+                    <td>~₹0.10/user/month</td>
+                    <td>Firebase Cloud Messaging for budget alerts. Free up to 10M messages/month — only a cost at
+                        significant scale.</td>
+                </tr>
+                <tr>
+                    <td><strong>Blended Variable Cost per Premium User</strong></td>
+                    <td><strong>~₹15–20/month</strong></td>
+                    <td><strong>Primarily App Store + gateway fees on the ₹99 collection</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="formula-block">Net Revenue per Premium User:
+            ₹99.00 (collected from user)
+            - ₹14.85 (15% App Store commission)
+            = ₹84.15 (arrives in our account)
+            - ₹ 2.00 (infrastructure + notification cost)
+            = ₹82.15 NET MARGIN per premium subscriber per month</div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 12</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.3 — MARKETING COSTS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09.3 — Marketing Cost Breakdown</span>
+        </div>
+
+        <div class="section-number">Section 09.3</div>
+        <div class="section-title">Marketing Cost Breakdown</div>
+        <div class="section-subtitle">Content-First · Community-Led · Cost-Effective</div>
+
+        <p>FinSight's marketing strategy is content-first and community-led — not paid-ad-first. This keeps costs low
+            while building authentic trust with a privacy-conscious audience that would distrust aggressive paid
+            advertising.</p>
+
+        <h3>Year 1 Marketing Budget</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Channel</th>
+                    <th>Monthly (₹)</th>
+                    <th>Annual (₹)</th>
+                    <th>Expected Outcome</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Content Creation Tools (Canva Pro, CapCut)</td>
+                    <td>400</td>
+                    <td>4,800</td>
+                    <td>Professional social media content without a designer. Canva Pro ~₹4,000/year.</td>
+                </tr>
+                <tr>
+                    <td>Micro-Influencer Partnerships (10K–100K followers)</td>
+                    <td>5,000</td>
+                    <td>60,000</td>
+                    <td>2–3 creator posts per month. Finance creators in this follower range charge ₹1,000–₹5,000 per
+                        post. Targets personal finance audience directly.</td>
+                </tr>
+                <tr>
+                    <td>App Store Optimization (ASO) Tools</td>
+                    <td>500</td>
+                    <td>6,000</td>
+                    <td>Keyword research for Play Store optimization. Primary driver of organic installs.</td>
+                </tr>
+                <tr>
+                    <td>Referral Program Credits</td>
+                    <td>2,000</td>
+                    <td>24,000</td>
+                    <td>~20 referrals/month × ₹99 value. Low cash cost since it's a free tier extension, not a cash
+                        payout.</td>
+                </tr>
+                <tr>
+                    <td>College Campus Outreach</td>
+                    <td>1,500</td>
+                    <td>18,000</td>
+                    <td>Events, flyers, ambassador program. Reaches student segment at low cost with high impact.</td>
+                </tr>
+                <tr>
+                    <td>Paid Boost — Launch Month Only</td>
+                    <td>3,000 (one-time)</td>
+                    <td>3,000</td>
+                    <td>Single targeted Instagram/Google boost during app launch week only.</td>
+                </tr>
+                <tr>
+                    <td><strong>TOTAL ANNUAL MARKETING BUDGET</strong></td>
+                    <td></td>
+                    <td><strong>₹1,15,800</strong></td>
+                    <td><strong>Content-led, community-first approach</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 13</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.4 — MONTH-BY-MONTH REVENUE
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09.4 — Month-by-Month Revenue (Year 1)</span>
+        </div>
+
+        <div class="section-number">Section 09.4</div>
+        <div class="section-title">Month-by-Month Revenue Model — Year 1</div>
+        <div class="section-subtitle">Key Assumptions · Monthly Ramp · Annual Summary</div>
+
+        <h3>Key Assumptions</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Assumption</th>
+                    <th>Value</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Paid conversion rate</td>
+                    <td>5%</td>
+                    <td>Industry benchmark for freemium consumer apps is 2–8%. We use 5% as a moderate estimate.</td>
+                </tr>
+                <tr>
+                    <td>Monthly churn rate</td>
+                    <td>8%</td>
+                    <td>Standard for early-stage consumer SaaS in India. Expected to fall to 4–5% by Year 2.</td>
+                </tr>
+                <tr>
+                    <td>Monthly install growth</td>
+                    <td>15% MoM</td>
+                    <td>Conservative — based on content marketing and referral programs starting Month 3.</td>
+                </tr>
+                <tr>
+                    <td>App Store take rate</td>
+                    <td>15%</td>
+                    <td>Google's reduced rate for developers earning under $1M/year.</td>
+                </tr>
+                <tr>
+                    <td>Premium : Premium Plus mix</td>
+                    <td>90:10 (Year 1)</td>
+                    <td>Premium Plus launches Month 5. Most users start at ₹99.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Monthly Revenue Ramp</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Month</th>
+                    <th>Cum. Installs</th>
+                    <th>Premium Users</th>
+                    <th>PP Users</th>
+                    <th>Gross Revenue (₹)</th>
+                    <th>Net Revenue (₹)</th>
+                    <th>Fixed Cost (₹)</th>
+                    <th>Net Position (₹)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>M1</td>
+                    <td>2,000</td>
+                    <td>100</td>
+                    <td>0</td>
+                    <td>9,900</td>
+                    <td>8,415</td>
+                    <td>23,453*</td>
+                    <td class="scenario-bad">-15,038</td>
+                </tr>
+                <tr>
+                    <td>M2</td>
+                    <td>4,300</td>
+                    <td>200</td>
+                    <td>0</td>
+                    <td>19,800</td>
+                    <td>16,830</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+377</td>
+                </tr>
+                <tr>
+                    <td>M3</td>
+                    <td>6,945</td>
+                    <td>320</td>
+                    <td>0</td>
+                    <td>31,680</td>
+                    <td>26,928</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+10,475</td>
+                </tr>
+                <tr>
+                    <td>M4</td>
+                    <td>9,987</td>
+                    <td>475</td>
+                    <td>0</td>
+                    <td>47,025</td>
+                    <td>39,971</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+23,518</td>
+                </tr>
+                <tr>
+                    <td>M5</td>
+                    <td>13,485</td>
+                    <td>620</td>
+                    <td>30</td>
+                    <td>61,950</td>
+                    <td>52,657</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+36,205</td>
+                </tr>
+                <tr>
+                    <td>M6</td>
+                    <td>17,508</td>
+                    <td>780</td>
+                    <td>55</td>
+                    <td>90,645</td>
+                    <td>77,048</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+60,596</td>
+                </tr>
+                <tr>
+                    <td>M7</td>
+                    <td>22,134</td>
+                    <td>920</td>
+                    <td>85</td>
+                    <td>1,12,185</td>
+                    <td>95,357</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+78,905</td>
+                </tr>
+                <tr>
+                    <td>M8</td>
+                    <td>27,454</td>
+                    <td>1,050</td>
+                    <td>120</td>
+                    <td>1,33,680</td>
+                    <td>1,13,628</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+97,176</td>
+                </tr>
+                <tr>
+                    <td>M9</td>
+                    <td>33,572</td>
+                    <td>1,150</td>
+                    <td>155</td>
+                    <td>1,52,445</td>
+                    <td>1,29,578</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+1,13,126</td>
+                </tr>
+                <tr>
+                    <td>M10</td>
+                    <td>40,608</td>
+                    <td>1,200</td>
+                    <td>185</td>
+                    <td>1,64,865</td>
+                    <td>1,40,135</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+1,23,683</td>
+                </tr>
+                <tr>
+                    <td>M11</td>
+                    <td>48,699</td>
+                    <td>1,220</td>
+                    <td>210</td>
+                    <td>1,73,490</td>
+                    <td>1,47,467</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+1,31,014</td>
+                </tr>
+                <tr>
+                    <td>M12</td>
+                    <td>58,004</td>
+                    <td>1,250</td>
+                    <td>240</td>
+                    <td>1,83,360</td>
+                    <td>1,55,856</td>
+                    <td>16,453</td>
+                    <td class="scenario-good">+1,39,403</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="table-note">*Month 1 fixed cost includes one-time setup (₹13,450) + launch marketing boost (₹3,000) +
+            standard monthly costs. PP = Premium Plus (₹249/month). Net Revenue = after 15% App Store fee.</p>
+
+        <div class="fin-highlight">
+            <h4>Year 1 Annual Summary</h4>
+            <div class="fin-highlight-grid">
+                <div class="fin-highlight-item"><span class="fin-highlight-value">₹15.57L</span><span
+                        class="fin-highlight-label">Total Gross Revenue</span></div>
+                <div class="fin-highlight-item"><span class="fin-highlight-value">₹13.23L</span><span
+                        class="fin-highlight-label">Total Net Revenue</span></div>
+                <div class="fin-highlight-item"><span class="fin-highlight-value">₹11.06L</span><span
+                        class="fin-highlight-label">Net Operating Profit</span></div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 14</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.5 — BREAK-EVEN ANALYSIS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09.5 — Break-Even Analysis</span>
+        </div>
+
+        <div class="section-number">Section 09.5</div>
+        <div class="section-title">Break-Even Analysis</div>
+        <div class="section-subtitle">Formula · Calculation · What It Means</div>
+
+        <h3>FinSight Break-Even Calculation</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Variable</th>
+                    <th>Value</th>
+                    <th>Source</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Total Monthly Fixed Costs</td>
+                    <td>₹8,453</td>
+                    <td>Section 09.2 — Fixed Cost Table</td>
+                </tr>
+                <tr>
+                    <td>Net Revenue per Premium User (after 15% App Store fee)</td>
+                    <td>₹84.15</td>
+                    <td>₹99 × 0.85 = ₹84.15</td>
+                </tr>
+                <tr>
+                    <td>Variable Cost per Premium User</td>
+                    <td>₹2.00</td>
+                    <td>Infrastructure + notification cost (Section 09.2)</td>
+                </tr>
+                <tr>
+                    <td><strong>Contribution Margin per User</strong></td>
+                    <td><strong>₹82.15</strong></td>
+                    <td>₹84.15 − ₹2.00 = ₹82.15</td>
+                </tr>
+                <tr>
+                    <td><strong>Break-Even Users Required</strong></td>
+                    <td><strong>103 subscribers</strong></td>
+                    <td>₹8,453 ÷ ₹82.15 = 102.9 ≈ 103</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="highlight-box">
+            <p><strong>We crossed 100 premium subscribers in Month 1.</strong> This means FinSight's core operations are
+                cash-flow break-even from the very first month of monetization — a direct result of the extremely low
+                fixed cost structure enabled by on-device architecture.</p>
+        </div>
+
+        <h3>Break-Even Including Marketing Costs</h3>
+        <div class="formula-block">Fixed Costs + Monthly Marketing (steady state):
+            ₹8,453 + ₹9,500 = ₹17,953 per month
+
+            Break-Even with Marketing = ₹17,953 ÷ ₹82.15 = 219 subscribers
+
+            We cross 219 subscribers in Month 2 → Full operational break-even by Month 2.</div>
+
+        <div class="metric-grid-3">
+            <div class="metric-card">
+                <span class="metric-card-value">103</span>
+                <span class="metric-card-label">Subscribers for core<br>break-even</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-card-value">219</span>
+                <span class="metric-card-label">Subscribers for full<br>break-even (incl. marketing)</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-card-value">Month 2</span>
+                <span class="metric-card-label">When we hit full<br>break-even</span>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 15</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.6 — GROSS & NET MARGIN
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09.6 — Gross & Net Margin Calculations</span>
+        </div>
+
+        <div class="section-number">Section 09.6</div>
+        <div class="section-title">Gross Margin & Net Margin</div>
+        <div class="section-subtitle">Formulas · Year-by-Year Calculations · Why Margins Improve</div>
+
+        <h3>Gross Margin</h3>
+        <div class="formula-block">Gross Margin = (Revenue − Cost of Goods Sold) ÷ Revenue × 100
+
+            For software, COGS = direct infrastructure costs to serve each user.
+            For FinSight, COGS is near-zero because users' phones do the processing.</div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>Net Revenue (₹)</th>
+                    <th>COGS — Infra to Serve Users (₹)</th>
+                    <th>Gross Profit (₹)</th>
+                    <th>Gross Margin</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Year 1</td>
+                    <td>13,23,042</td>
+                    <td>1,52,120</td>
+                    <td>11,70,922</td>
+                    <td><strong class="scenario-good">~88%</strong></td>
+                </tr>
+                <tr>
+                    <td>Year 2</td>
+                    <td>1,31,47,800</td>
+                    <td>5,24,912</td>
+                    <td>1,26,22,888</td>
+                    <td><strong class="scenario-good">~96%</strong></td>
+                </tr>
+                <tr>
+                    <td>Year 3</td>
+                    <td>5,03,14,050</td>
+                    <td>10,06,281</td>
+                    <td>4,93,07,769</td>
+                    <td><strong class="scenario-good">~98%</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Net Margin</h3>
+        <div class="formula-block">Net Margin = (Net Profit ÷ Revenue) × 100
+
+            Net Profit = Revenue − ALL costs (COGS + Marketing + Team + Admin)</div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>Net Revenue (₹)</th>
+                    <th>Total Operating Costs (₹)</th>
+                    <th>Net Profit (₹)</th>
+                    <th>Net Margin</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Year 1</td>
+                    <td>13,23,042</td>
+                    <td>2,17,250</td>
+                    <td>11,05,792</td>
+                    <td><strong class="scenario-good">~84%</strong></td>
+                </tr>
+                <tr>
+                    <td>Year 2</td>
+                    <td>1,31,47,800</td>
+                    <td>29,50,000</td>
+                    <td>1,01,97,800</td>
+                    <td><strong class="scenario-good">~78%</strong></td>
+                </tr>
+                <tr>
+                    <td>Year 3</td>
+                    <td>5,03,14,050</td>
+                    <td>73,00,000</td>
+                    <td>4,30,14,050</td>
+                    <td><strong class="scenario-good">~85%</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 16</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.7 — UNIT ECONOMICS
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09.7 — Unit Economics</span>
+        </div>
+
+        <div class="section-number">Section 09.7</div>
+        <div class="section-title">Unit Economics</div>
+        <div class="section-subtitle">ARPU · CAC · LTV · Churn · LTV:CAC Ratio</div>
+
+        <h3>ARPU — Average Revenue Per User</h3>
+        <div class="formula-block">Blended ARPU = (% Premium × ₹99) + (% Premium Plus × ₹249)
+            = (0.90 × ₹99) + (0.10 × ₹249)
+            = ₹89.10 + ₹24.90
+            = ₹114 per month</div>
+
+        <h3>CAC — Customer Acquisition Cost</h3>
+        <div class="formula-block">CAC = Total Annual Marketing Spend ÷ Total New Paying Users
+
+            = ₹1,15,800 ÷ 1,490 paying users
+            = ₹77.7 ≈ ₹78 per paying user</div>
+
+        <h3>LTV — Lifetime Value</h3>
+        <div class="formula-block">Monthly Churn Rate = 8%
+            Average Subscription Life = 1 ÷ 0.08 = 12.5 months
+
+            LTV = ARPU × Avg Subscription Life × Gross Margin
+            = ₹114 × 12.5 × 0.88
+            = ₹1,254 per paying user</div>
+
+        <h3>LTV:CAC Ratio</h3>
+        <div class="formula-block">LTV:CAC = ₹1,254 ÷ ₹78 = 16.1 : 1
+
+            Industry benchmark: >3:1 is healthy | >5:1 is excellent | 16:1 is exceptional</div>
+
+        <h3>Unit Economics Summary</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Year 1</th>
+                    <th>Year 2 Target</th>
+                    <th>Why It Changes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Blended ARPU</td>
+                    <td>₹114/month</td>
+                    <td>₹130/month</td>
+                    <td>More users upgrading to Premium Plus and Business tier</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>₹78/user</td>
+                    <td>₹120/user</td>
+                    <td>Marketing spend increases in Y2 to drive faster growth</td>
+                </tr>
+                <tr>
+                    <td>Monthly Churn Rate</td>
+                    <td>8%</td>
+                    <td>5%</td>
+                    <td>Product matures; users more embedded in daily habit</td>
+                </tr>
+                <tr>
+                    <td>Average LTV</td>
+                    <td>₹1,254</td>
+                    <td>₹2,340</td>
+                    <td>Lower churn × higher ARPU = significantly higher lifetime value</td>
+                </tr>
+                <tr>
+                    <td><strong>LTV:CAC Ratio</strong></td>
+                    <td><strong>16:1</strong></td>
+                    <td><strong>19.5:1</strong></td>
+                    <td>LTV grows faster than CAC — improving business health</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 17</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     09.8 — FINANCIAL SUMMARY DASHBOARD
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">09.8 — Financial Summary Dashboard</span>
+        </div>
+
+        <div class="section-number">Section 09.8</div>
+        <div class="section-title">Financial Summary Dashboard</div>
+        <div class="section-subtitle">All Key Financial Metrics in One View</div>
+
+        <div class="fin-highlight" style="margin-bottom:20px">
+            <h4>3-Year Financial Snapshot</h4>
+            <div class="fin-highlight-grid">
+                <div class="fin-highlight-item"><span class="fin-highlight-value">₹13.2L</span><span
+                        class="fin-highlight-label">Year 1 Net Revenue</span></div>
+                <div class="fin-highlight-item"><span class="fin-highlight-value">₹1.31 Cr</span><span
+                        class="fin-highlight-label">Year 2 Net Revenue</span></div>
+                <div class="fin-highlight-item"><span class="fin-highlight-value">₹5.03 Cr</span><span
+                        class="fin-highlight-label">Year 3 Net Revenue</span></div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Key Metric</th>
+                    <th>Value</th>
+                    <th>What It Means</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>One-Time Setup Cost</td>
+                    <td>₹13,450</td>
+                    <td>Total cost to legally launch the app</td>
+                </tr>
+                <tr>
+                    <td>Monthly Fixed Cost</td>
+                    <td>₹8,453</td>
+                    <td>What we pay every month regardless of user count</td>
+                </tr>
+                <tr>
+                    <td>Break-Even (core ops)</td>
+                    <td>103 subscribers</td>
+                    <td>Number of paying users to cover monthly fixed costs</td>
+                </tr>
+                <tr>
+                    <td>Break-Even (incl. marketing)</td>
+                    <td>219 subscribers</td>
+                    <td>Crossed in Month 2 of operations</td>
+                </tr>
+                <tr>
+                    <td>Year 1 Gross Revenue</td>
+                    <td>₹15,56,520</td>
+                    <td>Total collected before App Store fees</td>
+                </tr>
+                <tr>
+                    <td>Year 1 Net Revenue</td>
+                    <td>₹13,23,042</td>
+                    <td>After 15% App Store commission</td>
+                </tr>
+                <tr>
+                    <td>Year 1 Net Profit</td>
+                    <td>₹11,05,792</td>
+                    <td>After all operating costs</td>
+                </tr>
+                <tr>
+                    <td>Year 1 Gross Margin</td>
+                    <td>~88%</td>
+                    <td>Industry-leading due to on-device architecture</td>
+                </tr>
+                <tr>
+                    <td>Year 1 Net Margin</td>
+                    <td>~84%</td>
+                    <td>Exceptionally high for a Year 1 bootstrapped startup</td>
+                </tr>
+                <tr>
+                    <td>Blended ARPU</td>
+                    <td>₹114/month</td>
+                    <td>Average monthly revenue per paying user</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>₹78/user</td>
+                    <td>Cost to acquire one paying user</td>
+                </tr>
+                <tr>
+                    <td>Average LTV</td>
+                    <td>₹1,254/user</td>
+                    <td>Lifetime revenue expected from one paying user</td>
+                </tr>
+                <tr>
+                    <td><strong>LTV:CAC Ratio</strong></td>
+                    <td><strong>16:1</strong></td>
+                    <td><strong>Exceptional — industry benchmark is >3:1</strong></td>
+                </tr>
+                <tr>
+                    <td>Year 3 Net Revenue</td>
+                    <td>₹5.03 Cr</td>
+                    <td>3-year revenue trajectory at conservative growth</td>
+                </tr>
+                <tr>
+                    <td>Year 3 Net Profit</td>
+                    <td>₹4.30 Cr</td>
+                    <td>Year 3 profitability at scale</td>
+                </tr>
+                <tr>
+                    <td>Year 3 Gross Margin</td>
+                    <td>~98%</td>
+                    <td>Near-perfect margin as infra costs become negligible</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 18</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     10 — RISK MITIGATION
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">10 — Risk Mitigation Framework</span>
+        </div>
+
+        <div class="section-number">Section 10</div>
+        <div class="section-title">Risk Mitigation Framework</div>
+        <div class="section-subtitle">Key Risks · Impact Assessment · Mitigation Strategy</div>
+
+        <div class="risk-card">
+            <div class="risk-header">
+                <span class="risk-badge risk-high">High Impact</span>
+                <span class="risk-name">SMS Deprecation by Banks</span>
+            </div>
+            <p class="risk-desc">Banks may migrate to in-app push notifications, reducing SMS volume over time.
+                <strong>Mitigation:</strong> Build multi-channel capture from Day 1 — notification parsing as a parallel
+                fallback channel. Pursue UPI platform partnerships for direct API access. SMS volumes remain dominant
+                for the next 3–5 years, providing sufficient runway to pivot gracefully.
+            </p>
+        </div>
+
+        <div class="risk-card">
+            <div class="risk-header">
+                <span class="risk-badge risk-high">Medium-High</span>
+                <span class="risk-name">Android Privacy Restrictions (READ_SMS)</span>
+            </div>
+            <p class="risk-desc">Google may tighten SMS access permissions in future Android versions.
+                <strong>Mitigation:</strong> Architect SMS parser as a swappable module. Monitor Android developer
+                previews. Explore accessibility service approach with full user transparency as an alternative. Actively
+                engage Google's policy team with our privacy-first use case as a legitimate example.
+            </p>
+        </div>
+
+        <div class="risk-card">
+            <div class="risk-header">
+                <span class="risk-badge risk-medium">Medium Impact</span>
+                <span class="risk-name">Low Premium Conversion Rate</span>
+            </div>
+            <p class="risk-desc">Conversion below 5% would slow revenue growth. <strong>Mitigation:</strong> Contextual
+                upsell triggers at high-value moments ("Detected 3 subscriptions you forgot about — Premium finds 12
+                more"). Aggressive 33% annual discount. In-app value messaging showing concrete time saved ("You've
+                logged 47 transactions manually — Premium does this automatically").</p>
+        </div>
+
+        <div class="risk-card">
+            <div class="risk-header">
+                <span class="risk-badge risk-medium">Medium Impact</span>
+                <span class="risk-name">Well-Funded Incumbent Competition</span>
+            </div>
+            <p class="risk-desc">Large fintech players could launch competing features. <strong>Mitigation:</strong>
+                Cloud-based competitors cannot replicate verifiable offline privacy — their business models require
+                internet connectivity. Approach UPI platforms as collaborators rather than competitors. Build deep user
+                loyalty before incumbents prioritize this feature. Our privacy moat is architectural, not just
+                marketing.</p>
+        </div>
+
+        <div class="risk-card">
+            <div class="risk-header">
+                <span class="risk-badge risk-medium">Medium Impact</span>
+                <span class="risk-name">Subscription Fatigue</span>
+            </div>
+            <p class="risk-desc">Users preferring free tools or one-time purchases. <strong>Mitigation:</strong> Strong
+                free tier ensures users retain basic value even without paying. Annual subscription option (33%
+                discount) reduces monthly cancellation impulse. 3-month subscription pause option instead of immediate
+                cancellation reduces permanent churn by ~30%.</p>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>Page 19</span>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     11 — LEGAL FRAMEWORK
+════════════════════════════════════════ -->
+    <div class="page">
+        <div class="page-header">
+            <span class="page-header-brand">FINSIGHT</span>
+            <span class="page-header-section">11 — Legal Framework & Compliance</span>
+        </div>
+
+        <div class="section-number">Section 11</div>
+        <div class="section-title">Legal Framework & Compliance</div>
+        <div class="section-subtitle">Privacy Policy · Regulatory Compliance · Terms of Use · IP Strategy</div>
+
+        <h3>Privacy Policy — Core Commitments</h3>
+        <div class="highlight-box">
+            <p><strong>Fundamental Commitment:</strong> FinSight is built on the principle that your financial data
+                belongs exclusively to you and should never leave your device without your explicit control.</p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Area</th>
+                    <th>FinSight's Position</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SMS Data Collection</td>
+                    <td>Read only from explicitly registered banks. Personal messages, OTPs, and promotional SMS are
+                        never accessed, read, or processed.</td>
+                </tr>
+                <tr>
+                    <td>On-Device Processing</td>
+                    <td>All SMS parsing, categorization, and AI computation occurs entirely on your device. Nothing
+                        transmitted to servers.</td>
+                </tr>
+                <tr>
+                    <td>Account Data</td>
+                    <td>Only email (for recovery) and encrypted password hash stored. Never plain-text. Never financial
+                        data.</td>
+                </tr>
+                <tr>
+                    <td>Cloud Backup (Optional)</td>
+                    <td>Encrypted on-device before upload to user's own Google Drive/iCloud. FinSight never holds
+                        decryption keys.</td>
+                </tr>
+                <tr>
+                    <td>Data Sharing</td>
+                    <td>Zero data sold, rented, or shared with advertisers, data brokers, or analytics companies.
+                        Architecturally impossible since we never receive it.</td>
+                </tr>
+                <tr>
+                    <td>User Rights</td>
+                    <td>Full export (CSV/PDF), immediate deletion via Settings, SMS permission revocable anytime,
+                        account deletion within 30 days upon request.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Regulatory Compliance</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Regulation</th>
+                    <th>Relevance to FinSight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>DPDPA 2023 (India)</td>
+                    <td>Primary data protection framework. FinSight's on-device model structurally exceeds DPDPA
+                        requirements.</td>
+                </tr>
+                <tr>
+                    <td>IT Act 2000 + IT Rules 2021</td>
+                    <td>Cybersecurity and data handling standards. Compliant by architecture.</td>
+                </tr>
+                <tr>
+                    <td>RBI Guidelines</td>
+                    <td>FinSight does not process payments or hold user funds. Not a payment aggregator — RBI PA
+                        licensing does not apply.</td>
+                </tr>
+                <tr>
+                    <td>Consumer Protection Act 2019</td>
+                    <td>User rights for subscription refunds addressed in Terms of Use.</td>
+                </tr>
+                <tr>
+                    <td>GDPR (future EU users)</td>
+                    <td>Compliant by default — on-device processing satisfies GDPR's data minimization and storage
+                        limitation principles.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Terms of Use — Key Points</h3>
+        <ul>
+            <li><strong>Subscriptions:</strong> Monthly or annual, auto-renew unless cancelled 24 hours before renewal
+            </li>
+            <li><strong>Business Tier:</strong> Minimum 5 seats, annual commitment, ₹499/seat/month</li>
+            <li><strong>Refund Policy:</strong> Available within 7 days of initial purchase with valid reason</li>
+            <li><strong>Payment Processing:</strong> Via Google Play Store or Apple App Store — FinSight never directly
+                handles card data</li>
+            <li><strong>No Financial Advice:</strong> FinSight provides informational tools only, not investment or tax
+                advice</li>
+            <li><strong>Governing Law:</strong> Laws of India. Disputes subject to Indian court jurisdiction.</li>
+        </ul>
+
+        <h3>Intellectual Property Strategy</h3>
+        <ul>
+            <li>Trademark registration of "FinSight" brand name and logo via Startup India IPR portal</li>
+            <li>Core SMS parsing logic and on-device ML pipeline protected as proprietary trade secrets</li>
+            <li>Open-source components used under permissive licenses (MIT, Apache 2.0) — no IP risk</li>
+        </ul>
+
+        <div class="highlight-box">
+            <p><strong>Regulatory Compliance Statement:</strong> FinSight is committed to full compliance with all
+                applicable Indian technology and financial regulations. Our privacy-first, on-device architecture is
+                designed to structurally exceed data protection requirements — making compliance a product feature, not
+                a legal checkbox.</p>
+        </div>
+
+        <div class="page-footer">
+            <span>© 2026 FinSight | All rights reserved</span>
+            <span>MMP 202 — Entrepreneurship and Business Incubation | Founding Team — 4 Members</span>
+        </div>
+    </div>
+
+</body>
+
+</html>
